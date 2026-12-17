@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính sách quyền riêng tư — Tóm tắt CLS (Privacy Policy)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #0d9488;
+      --accent-soft: #f0fdfa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141211;
+        --card: #1c1917;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2e2a27;
+        --accent: #14b8a6;
+        --accent-soft: rgba(20, 184, 166, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font: 400 15px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 28px 32px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 16.5px;
+      color: var(--accent);
+    }
+    p { margin: 0 0 10px; }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+      font-size: 13px;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--accent-soft);
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Tóm tắt CLS — Browser Extension</span>
+      <h1>Chính sách quyền riêng tư / Privacy Policy</h1>
+      <p class="meta">Cập nhật lần cuối / Last updated: 16/12/2026</p>
+    </header>
+
+    <section lang="vi">
+      <h2>1. Cam kết cốt lõi</h2>
+      <p>
+        Tiện ích mở rộng <strong>Tóm tắt CLS</strong> được thiết kế nhằm hỗ trợ nhân viên y tế đọc, gộp và rút gọn nhanh kết quả cận lâm sàng (xét nghiệm, chẩn đoán hình ảnh, thăm dò chức năng, phiếu khám chuyên khoa) ngay trên hệ thống quản lý bệnh viện nội bộ (HIS).
+        Tiện ích <strong>không thu thập, không lưu trữ tập trung, không theo dõi và không truyền tải</strong> bất kỳ dữ liệu bệnh nhân hay thông tin cá nhân nào ra máy chủ bên ngoài.
+      </p>
+
+      <h2>2. Xử lý dữ liệu hoàn toàn cục bộ</h2>
+      <ul>
+        <li>Toàn bộ quá trình đọc bảng kết quả, giải mã văn bản từ tệp PDF (sử dụng thư viện <code>pdf.js</code> đóng gói sẵn trong tiện ích), lọc chỉ số và gộp phiếu đều thực hiện <strong>100% cục bộ</strong> trên trình duyệt của người dùng.</li>
+        <li>Tiện ích chỉ ghi dữ liệu tạm thời vào <code>chrome.storage.local</code> và bộ nhớ phiên trình duyệt (<code>sessionStorage</code> / <code>localStorage</code>) ngay trên máy tính cá nhân để lưu tùy chọn hiển thị (chế độ sáng/tối, định dạng rút gọn, trạng thái tạm dừng) và phiên gộp hiện hành. Phiên gộp tự động xóa khi chuyển sang người bệnh khác hoặc khi người dùng bấm Xóa.</li>
+      </ul>
+
+      <h2>3. Kết nối mạng</h2>
+      <ul>
+        <li><strong>Hệ thống HIS nội bộ (<code>172.16.0.7</code>):</strong> Chỉ sử dụng phiên đăng nhập sẵn có của chính người dùng trên mạng LAN bệnh viện để tải dữ liệu phiếu CLS phục vụ hiển thị và rút gọn cục bộ.</li>
+        <li><strong>Trang công cụ đi kèm (<code>qtrungyb.github.io/ttcls</code>):</strong> Đồng bộ cục bộ thiết lập giao diện và chuyển chuỗi kết quả khi người dùng chủ động mở công cụ web.</li>
+        <li><strong>Từ điển viết tắt chỉ số (<code>abbreviations.json</code>):</strong> Chỉ thực hiện truy vấn đọc (HTTP GET) một chiều để tải danh mục tên viết tắt xét nghiệm chung; hoàn toàn không gửi kèm dữ liệu người bệnh hay thông tin nhận dạng thiết bị.</li>
+      </ul>
+
+      <h2>4. Chia sẻ với bên thứ ba</h2>
+      <p>Tiện ích không sử dụng công cụ quảng cáo, không tích hợp mã phân tích hành vi (analytics) và không chia sẻ bất kỳ dữ liệu nào cho bên thứ ba.</p>
+    </section>
+
+    <hr>
+
+    <section lang="en">
+      <h2>1. Summary (English)</h2>
+      <p>
+        <strong>Tóm tắt CLS</strong> is a clinical productivity browser extension that helps healthcare staff extract and format laboratory results, imaging/functional test conclusions, and specialty consultation reports from an internal Hospital Information System (HIS).
+        We <strong>do not collect, sell, track, or transmit</strong> any patient health information (PHI), credentials, or personal user data to any external server.
+      </p>
+
+      <h2>2. Local-Only Processing &amp; Storage</h2>
+      <ul>
+        <li>All HTML table parsing, PDF text extraction (via the locally bundled <code>pdf.js</code> library), indicator filtering, and clipboard formatting run <strong>100% locally</strong> inside the user's browser.</li>
+        <li>Browser storage (<code>chrome.storage.local</code>, <code>sessionStorage</code>, <code>localStorage</code>) is used strictly on the user's device to persist UI preferences (theme, formatting options, pause state), cache the medical abbreviation map, and hold the active merge session until cleared or replaced by a new patient record.</li>
+      </ul>
+
+      <h2>3. Network Access</h2>
+      <ul>
+        <li><strong>Internal Hospital HIS (<code>172.16.0.7</code>):</strong> Operates strictly within the user's existing authenticated LAN session to read clinical documents requested by the user.</li>
+        <li><strong>Companion Web Tool (<code>qtrungyb.github.io/ttcls</code>):</strong> Bridges local formatting settings and user-initiated clinical summaries.</li>
+        <li><strong>Read-Only Abbreviation Dictionary:</strong> Performs a read-only GET request to fetch a static, non-personal medical abbreviation list (<code>abbreviations.json</code>). No user or patient data is ever included in this request.</li>
+      </ul>
+
+      <h2>4. Permissions Usage</h2>
+      <ul>
+        <li><code>sidePanel</code>: Displays the optional side-panel workspace alongside the HIS tab.</li>
+        <li><code>scripting</code> &amp; <code>tabs</code>: Reads clinical result tables/reports on the active HIS tab and inserts formatted summaries into the focused text input when requested.</li>
+        <li><code>storage</code>: Saves local user preferences, cached abbreviations, and temporary merge sessions.</li>
+        <li><code>clipboardWrite</code>: Copies formatted clinical summaries to the clipboard.</li>
+        <li><code>offscreen</code>: Runs bundled <code>pdf.js</code> for local PDF parsing and reliable clipboard copy in Manifest V3.</li>
+      </ul>
+
+      <h2>5. Contact</h2>
+      <p>
+        For questions or support regarding this extension, please visit the project page at
+        <a href="https://github.com/qtrungyb" target="_blank" rel="noopener noreferrer">github.com/qtrungyb</a>
+        or <a href="https://qtrungyb.github.io/ttcls/" target="_blank" rel="noopener noreferrer">qtrungyb.github.io/ttcls</a>.
+      </p>
+    </section>
+
+    <footer>
+      Tóm tắt CLS — Local clinical summary assistant.
+    </footer>
+  </main>
+</body>
+</html>
